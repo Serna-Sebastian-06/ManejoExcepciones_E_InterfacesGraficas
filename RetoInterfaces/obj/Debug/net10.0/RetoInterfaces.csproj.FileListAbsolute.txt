@@ -1,0 +1,14 @@
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\bin\Debug\net10.0\RetoInterfaces.exe
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\bin\Debug\net10.0\RetoInterfaces.deps.json
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\bin\Debug\net10.0\RetoInterfaces.runtimeconfig.json
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\bin\Debug\net10.0\RetoInterfaces.dll
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\bin\Debug\net10.0\RetoInterfaces.pdb
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.AssemblyInfoInputs.cache
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.AssemblyInfo.cs
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.csproj.CoreCompileInputs.cache
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.dll
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\refint\RetoInterfaces.dll
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.pdb
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\RetoInterfaces.genruntimeconfig.cache
+c:\Users\sebas\OneDrive\Documentos\C#\ManejoExcepciones_E_InterfacesGraficas\RetoInterfaces\obj\Debug\net10.0\ref\RetoInterfaces.dll
